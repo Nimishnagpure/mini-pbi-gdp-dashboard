@@ -1,4 +1,4 @@
-# gdp-life-expectancy-powerbi
+# GDP-Life-Expectancy-Powerbi
 
 A Power BI dashboard comparing GDP, GDP growth, and life expectancy trends across 200+ countries and regions, built from World Bank-style historical data.
 
